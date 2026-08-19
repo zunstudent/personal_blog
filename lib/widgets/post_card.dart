@@ -3,6 +3,7 @@ import '../models/post_model.dart';
 
 /// Widget reusable — dipakai di home, bookmark, atau dimana pun butuh list post.
 /// Ini contoh kenapa lib/widgets/ dipisah dari lib/modules/: biar gak duplikat UI.
+/// tes rawr
 class PostCard extends StatelessWidget {
   final PostModel post;
   final VoidCallback? onTap;
